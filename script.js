@@ -56,12 +56,13 @@ function processCommand(rawCmd) {
         case 'projects':
             response = `Featured Projects:
   1. AEO Audit Pro -> https://aeoaudit-pro.com/
-  2. Diploma.ba -> https://diploma.ba/
-  3. GeoLock -> https://terenska-evidencija.vercel.app/
-  4. Elite Bounce -> https://elitebounce.fit
-  5. MindVault -> https://aucs2-4yaaa-aaaab-abqba-cai.icp0.io/
-  6. Budžetske Krtice -> https://budzetske-krtice.vercel.app/
-  7. GarfieldCoin -> https://jnyc6-7yaaa-aaaak-qunkq-cai.icp.net`;
+  2. SolClash -> https://solclash.xyz/
+  3. Diploma.ba -> https://diploma.ba/
+  4. GeoLock -> https://terenska-evidencija.vercel.app/
+  5. Elite Bounce -> https://elitebounce.fit
+  6. MindVault -> https://aucs2-4yaaa-aaaab-abqba-cai.icp0.io/
+  7. Budžetske Krtice -> https://budzetske-krtice.vercel.app/
+  8. GarfieldCoin -> https://jnyc6-7yaaa-aaaak-qunkq-cai.icp.net`;
             break;
 
         case 'skills':
